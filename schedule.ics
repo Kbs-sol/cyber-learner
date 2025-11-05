@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CyberMastery//Training Schedule//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CyberMastery Training - 12 Week Intensive
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:cm-week1-mon@cybermastery.local
+DTSTART:20251020T090000Z
+DTEND:20251020T110000Z
+SUMMARY:Week 1: Linux Fundamentals - Command-line basics
+DESCRIPTION:Practice 50 essential commands. Deliverable: command_journal.txt
+LOCATION:Local Lab
+END:VEVENT
+BEGIN:VEVENT
+UID:cm-week1-tue@cybermastery.local
+DTSTART:20251021T090000Z
+DTEND:20251021T110000Z
+SUMMARY:Week 1: Linux Fundamentals - Permissions and processes
+DESCRIPTION:Complete chmod/chown exercises. Deliverable: permissions_lab.txt
+LOCATION:Local Lab
+END:VEVENT
+BEGIN:VEVENT
+UID:cm-week1-wed@cybermastery.local
+DTSTART:20251022T090000Z
+DTEND:20251022T120000Z
+SUMMARY:Week 1 Lab: OverTheWire Bandit Levels 0-10
+DESCRIPTION:Document all flags. Deliverable: bandit_flags_1-10.txt
+LOCATION:Remote Lab
+END:VEVENT
+BEGIN:VEVENT
+UID:cm-week6-cap@cybermastery.local
+DTSTART:20251124T090000Z
+DTEND:20251124T170000Z
+SUMMARY:Mid-Course Capstone: 3-Host Pentest
+DESCRIPTION:Full exploitation chain. Deliverable: midterm_report.pdf
+LOCATION:Local Lab
+END:VEVENT
+BEGIN:VEVENT
+UID:cm-week12-cap@cybermastery.local
+DTSTART:20260106T090000Z
+DTEND:20260107T010000Z
+SUMMARY:Final Capstone: Full Exploitation Chain
+DESCRIPTION:Complete project with remediation. Deliverable: final_report.pdf
+LOCATION:Local Lab
+END:VEVENT
+END:VCALENDAR

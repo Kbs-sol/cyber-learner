@@ -1,0 +1,101 @@
+CyberMastery - Google Drive Deployment Instructions
+===================================================
+
+This document explains how to set up Google Drive integration for automated
+file uploads and the Apps Script reminder system.
+
+REQUIRED OAUTH SCOPES:
+---------------------
+When setting up Google API credentials, include these scopes:
+- https://www.googleapis.com/auth/drive.file
+- https://www.googleapis.com/auth/drive.folders
+- https://www.googleapis.com/auth/gmail.send (for Apps Script reminders)
+
+STEP 1: Enable Google Drive API
+--------------------------------
+1. Go to https://console.cloud.google.com/
+2. Create a new project: "CyberMastery Training"
+3. Enable APIs:
+   - Google Drive API
+   - Gmail API (for reminders)
+4. Navigate to "Credentials" → "Create Credentials" → "OAuth 2.0 Client ID"
+5. Choose "Desktop app" as application type
+6. Download credentials JSON file
+7. Save as 'credentials.json' in the package directory
+
+STEP 2: Install Google API Client
+----------------------------------
+pip install --upgrade google-api-python-client google-auth-httplib2 google-auth-oauthlib
+
+STEP 3: Run Drive Upload Script
+--------------------------------
+python3 drive_upload.py
+
+On first run, this will:
+- Open browser for OAuth consent
+- Request permissions for Drive and Gmail access
+- Save authentication token locally
+- Upload course-package.zip to 47-CyberMastery folder
+- Return folder and file IDs
+
+STEP 4: Deploy Google Apps Script
+----------------------------------
+1. Go to https://script.google.com/
+2. Create new project: "47_CyberMastery_Reminder"
+3. Copy contents of apps_script_code.js into Code.gs
+4. Copy contents of apps_script_manifest.json into appsscript.json
+5. Deploy as web app:
+   - Execute as: Me
+   - Who has access: Anyone
+6. Authorize required permissions
+7. Copy deployment URL
+8. Test with: curl <DEPLOYMENT_URL>/test
+
+The Apps Script will:
+- Check intake.json for ethics acceptance
+- Send daily reminders Mon-Fri at configured time
+- Skip weekends by default (unless allow_weekend_personal = true)
+- Provide web endpoint to toggle personal task reminders
+
+STEP 5: Configure Notion Integration (Optional)
+-----------------------------------------------
+If using Notion for task tracking:
+
+1. Create Notion integration at https://www.notion.so/my-integrations
+2. Copy integration token
+3. Create database in Notion workspace
+4. Share database with integration
+5. Edit notion_push.js:
+   - Set NOTION_TOKEN = "your_integration_token"
+   - Set DATABASE_ID = "your_database_id"
+6. Run: node notion_push.js
+
+This will post daily tasks to your Notion database automatically.
+
+STEP 6: Verify Setup
+--------------------
+python3 drive_upload.py --verify
+# Should output: ✅ All connections verified
+
+TROUBLESHOOTING:
+---------------
+Error: "invalid_grant"
+→ Delete token.json and re-authenticate
+
+Error: "insufficient permissions"
+→ Check OAuth scopes include drive.file and gmail.send
+
+Error: "quota exceeded"
+→ Check API quota limits in Google Cloud Console
+
+SECURITY NOTES:
+--------------
+- credentials.json contains sensitive OAuth secrets - do not commit to Git
+- token.json contains access tokens - store securely
+- Apps Script deployment URL should not be shared publicly
+- Notion integration token should be kept private
+
+For production deployment, consider using:
+- Google Cloud service accounts for automated uploads
+- Cloud Secret Manager for credential storage
+- Deployment automation with Terraform/CloudFormation

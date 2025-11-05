@@ -1,0 +1,63 @@
+week,day,date_offset,task_type,domain,task_title,estimated_hours,deliverable,rubric_weight,pass_threshold,notes
+1,Monday,0,Learning,Linux Fundamentals,Command-line basics and file system navigation,2,command_journal.txt,10,70,Practice 50 essential commands
+1,Tuesday,1,Learning,Linux Fundamentals,Permissions and process management,2,permissions_lab.txt,10,70,Complete chmod/chown exercises
+1,Wednesday,2,Lab,Linux Fundamentals,OverTheWire Bandit Levels 0-10,3,bandit_flags_1-10.txt,30,70,Document all flags
+1,Thursday,3,Learning,Linux Fundamentals,Shell scripting basics,2,basic_script.sh,15,70,Create 3 automation scripts
+1,Friday,4,Lab,Linux Fundamentals,File analysis and forensics challenge,3,forensics_report.txt,35,70,Find hidden data in provided files
+2,Monday,7,Learning,Networking Basics,OSI model and TCP/IP fundamentals,2,network_notes.md,10,70,Summarize each layer
+2,Tuesday,8,Learning,Networking Basics,IP addressing and subnetting,2,subnetting_exercises.txt,10,70,Complete 20 subnetting problems
+2,Wednesday,9,Lab,Networking Basics,Packet capture and analysis with Wireshark,3,packet_analysis.pcapng,30,70,Analyze provided traffic capture
+2,Thursday,10,Learning,Networking Basics,Common protocols: HTTP DNS SMTP FTP,2,protocol_comparison.csv,15,70,Create protocol reference table
+2,Friday,11,Lab,Networking Basics,Network reconnaissance challenge,3,recon_report.pdf,35,70,Map target network topology
+3,Monday,14,Learning,Web Application Security,HTTP methods and web architecture,2,http_notes.md,10,70,Document request/response cycle
+3,Tuesday,15,Learning,Web Application Security,OWASP Top 10 overview,2,owasp_summary.txt,10,70,Describe each vulnerability
+3,Wednesday,16,Lab,Web Application Security,SQL injection in DVWA,3,sqli_exploits.txt,30,70,Extract database contents
+3,Thursday,17,Learning,Web Application Security,XSS and CSRF attacks,2,xss_examples.html,15,70,Create 5 XSS payloads
+3,Friday,18,Lab,Web Application Security,WebGoat vulnerability exploitation,3,webgoat_completions.json,35,70,Complete 10 WebGoat modules
+4,Monday,21,Learning,Python Scripting,Python basics for security,2,python_exercises.py,10,70,Complete 15 exercises
+4,Tuesday,22,Learning,Python Scripting,Socket programming and network scripts,2,port_scanner.py,15,70,Build basic port scanner
+4,Wednesday,23,Lab,Python Scripting,Automate reconnaissance tasks,3,recon_automation.py,30,70,Create enumeration tool
+4,Thursday,24,Learning,Python Scripting,Exploit development with pwntools,2,pwntools_intro.py,10,70,Complete 3 CTF challenges
+4,Friday,25,Lab,Python Scripting,Build custom web fuzzer,3,custom_fuzzer.py,35,70,Functional directory fuzzer
+5,Monday,28,Learning,Ethical Hacking Basics,Penetration testing methodology,2,methodology_notes.md,10,70,Document each phase
+5,Tuesday,29,Learning,Ethical Hacking Basics,Information gathering techniques,2,osint_report.txt,10,70,Research sample target
+5,Wednesday,30,Lab,Ethical Hacking Basics,Vulnerability scanning with Nmap,3,nmap_scan_results.txt,30,70,Comprehensive network scan
+5,Thursday,31,Learning,Ethical Hacking Basics,Exploitation with Metasploit,2,metasploit_notes.md,15,70,Document framework usage
+5,Friday,32,Lab,Ethical Hacking Basics,Compromise vulnerable VM,3,pwned_proof.txt,35,70,Obtain root access and flag
+6,Monday,35,Learning,Network Security Monitoring,IDS/IPS concepts,2,ids_comparison.csv,10,70,Compare Snort vs Suricata
+6,Tuesday,36,Learning,Network Security Monitoring,Log analysis and SIEM basics,2,log_analysis_exercises.txt,10,70,Analyze sample logs
+6,Wednesday,37,Lab,Network Security Monitoring,Deploy Snort and write rules,3,snort_rules.txt,30,70,Detect 5 attack patterns
+6,Thursday,38,Learning,Network Security Monitoring,Threat hunting fundamentals,2,threat_hunting_plan.md,15,70,Create hunting hypothesis
+6,Friday,39,Lab,Network Security Monitoring,Blue team defense challenge,3,defense_report.pdf,35,70,Detect and mitigate simulated attack
+6,Saturday,40,Capstone,Mid-Course Assessment,Pentest 3-host local lab,8,midterm_report.pdf,100,70,Full exploitation chain documented
+7,Monday,42,Learning,Binary Exploitation Intro,Memory layout and stack basics,2,memory_diagram.pdf,10,70,Diagram stack frame
+7,Tuesday,43,Learning,Binary Exploitation Intro,Buffer overflow fundamentals,2,overflow_notes.md,10,70,Explain vulnerability mechanics
+7,Wednesday,44,Lab,Binary Exploitation Intro,Exploit stack buffer overflow,3,exploit_bof.py,30,70,Control EIP and spawn shell
+7,Thursday,45,Learning,Binary Exploitation Intro,Shellcode development,2,custom_shellcode.asm,15,70,Write 3 shellcodes
+7,Friday,46,Lab,Binary Exploitation Intro,Bypass stack canaries,3,bypass_canary.py,35,70,Defeat stack protection
+8,Monday,49,Learning,Reverse Engineering,Assembly language basics,2,assembly_exercises.asm,10,70,Write 10 simple programs
+8,Tuesday,50,Learning,Reverse Engineering,Static analysis with Ghidra,2,ghidra_analysis.txt,10,70,Reverse sample binary
+8,Wednesday,51,Lab,Reverse Engineering,Crack simple crackme challenge,3,crackme_solution.txt,30,70,Find password or patch binary
+8,Thursday,52,Learning,Reverse Engineering,Dynamic analysis with GDB,2,gdb_exercises.txt,15,70,Debug and patch binary
+8,Friday,53,Lab,Reverse Engineering,Reverse engineering CTF challenge,3,ctf_writeup.md,35,70,Document complete solution
+9,Monday,56,Learning,Malware Analysis,Malware analysis fundamentals,2,malware_types.md,10,70,Categorize malware families
+9,Tuesday,57,Learning,Malware Analysis,Static malware analysis,2,static_analysis_report.pdf,10,70,Analyze sample without execution
+9,Wednesday,58,Lab,Malware Analysis,Dynamic analysis in sandbox,3,behavioral_analysis.txt,30,70,Document malware behavior
+9,Thursday,59,Learning,Malware Analysis,Unpacking and deobfuscation,2,unpacking_notes.md,15,70,Unpack sample malware
+9,Friday,60,Lab,Malware Analysis,Full malware analysis report,3,malware_report.pdf,35,70,Complete DFIR-style report
+10,Monday,63,Learning,Advanced Exploitation,Heap exploitation basics,2,heap_notes.md,10,70,Explain heap structures
+10,Tuesday,64,Learning,Advanced Exploitation,Format string vulnerabilities,2,format_string_exploit.py,15,70,Exploit format string bug
+10,Wednesday,65,Lab,Advanced Exploitation,Heap overflow exploitation,3,heap_exploit.py,30,70,Achieve arbitrary write
+10,Thursday,66,Learning,Advanced Exploitation,Return-Oriented Programming,2,rop_chain.py,15,70,Build ROP chain manually
+10,Friday,67,Lab,Advanced Exploitation,Advanced exploitation challenge,3,advanced_pwn.py,30,70,Defeat modern protections
+11,Monday,70,Learning,Secure Coding,Input validation and sanitization,2,secure_code_review.md,10,70,Review vulnerable code
+11,Tuesday,71,Learning,Secure Coding,Authentication and session management,2,auth_implementation.py,10,70,Implement secure auth
+11,Wednesday,72,Lab,Secure Coding,Fix vulnerable web application,3,fixed_code.zip,30,70,Remediate 10 vulnerabilities
+11,Thursday,73,Learning,Secure Coding,Cryptography best practices,2,crypto_implementation.py,15,70,Implement secure encryption
+11,Friday,74,Lab,Secure Coding,Secure coding challenge,3,secure_app.zip,35,70,Build hardened application
+12,Monday,77,Learning,Bug Bounty Methodology,Bug bounty platforms and scope,2,bounty_notes.md,10,70,Research top programs
+12,Tuesday,78,Learning,Bug Bounty Methodology,Advanced recon and enumeration,2,recon_methodology.md,10,70,Document workflow
+12,Wednesday,79,Lab,Bug Bounty Methodology,Practice on HackerOne Hacktivity,3,bounty_writeups.md,30,70,Analyze 5 disclosed reports
+12,Thursday,80,Learning,Bug Bounty Methodology,Report writing best practices,2,sample_report.pdf,15,70,Write professional report
+12,Friday,81,Lab,Bug Bounty Methodology,Bug hunting simulation,3,findings_report.pdf,35,70,Document 3 vulnerabilities
+12,Saturday,82,Capstone,Final Assessment,Full exploitation chain and remediation,16,final_report.pdf,100,70,Complete capstone project

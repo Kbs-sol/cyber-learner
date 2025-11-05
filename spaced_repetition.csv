@@ -1,0 +1,31 @@
+concept_id,concept_name,domain,initial_learned_date,review_day_1,review_day_3,review_day_7,review_day_14,review_day_30,notes
+1,Linux file permissions,Linux Fundamentals,Day 2,Day 3,Day 5,Day 9,Day 16,Day 32,chmod/chown/umask
+2,TCP handshake,Networking Basics,Day 8,Day 9,Day 11,Day 15,Day 22,Day 38,SYN/SYN-ACK/ACK
+3,SQL injection,Web Application Security,Day 16,Day 17,Day 19,Day 23,Day 30,Day 46,UNION-based and blind SQLi
+4,XSS types,Web Application Security,Day 17,Day 18,Day 20,Day 24,Day 31,Day 47,Stored/Reflected/DOM XSS
+5,Python socket programming,Python Scripting,Day 22,Day 23,Day 25,Day 29,Day 36,Day 52,Client/server basics
+6,Metasploit modules,Ethical Hacking Basics,Day 31,Day 32,Day 34,Day 38,Day 45,Day 61,Exploit/Auxiliary/Post
+7,Snort rules syntax,Network Security Monitoring,Day 37,Day 38,Day 40,Day 44,Day 51,Day 67,Alert/Log/Pass actions
+8,Stack frame layout,Binary Exploitation Intro,Day 42,Day 43,Day 45,Day 49,Day 56,Day 72,EBP/ESP/Return address
+9,Buffer overflow exploitation,Binary Exploitation Intro,Day 44,Day 45,Day 47,Day 51,Day 58,Day 74,NOP sled technique
+10,Assembly instructions,Reverse Engineering,Day 49,Day 50,Day 52,Day 56,Day 63,Day 79,MOV/PUSH/POP/CALL
+11,Ghidra decompilation,Reverse Engineering,Day 50,Day 51,Day 53,Day 57,Day 64,Day 80,Function analysis
+12,Malware indicators,Malware Analysis,Day 56,Day 57,Day 59,Day 63,Day 70,Day 86,IOCs and artifacts
+13,Heap structures,Advanced Exploitation,Day 63,Day 64,Day 66,Day 70,Day 77,Day 93,malloc/free internals
+14,ROP chain building,Advanced Exploitation,Day 66,Day 67,Day 69,Day 73,Day 80,Day 96,Gadget chaining
+15,Input validation,Secure Coding,Day 70,Day 71,Day 73,Day 77,Day 84,Day 100,Whitelist vs blacklist
+16,Bug bounty recon,Bug Bounty Methodology,Day 78,Day 79,Day 81,Day 85,Day 92,Day 108,Subdomain enumeration
+17,Report writing,Bug Bounty Methodology,Day 80,Day 81,Day 83,Day 87,Day 94,Day 110,Professional disclosure
+18,Nmap scan types,Ethical Hacking Basics,Day 30,Day 31,Day 33,Day 37,Day 44,Day 60,-sS/-sT/-sU/-sV
+19,HTTP headers,Web Application Security,Day 14,Day 15,Day 17,Day 21,Day 28,Day 44,Request/Response headers
+20,Wireshark filters,Networking Basics,Day 9,Day 10,Day 12,Day 16,Day 23,Day 39,Display and capture filters
+21,Python pwntools,Python Scripting,Day 24,Day 25,Day 27,Day 31,Day 38,Day 54,ELF/ROP/shellcraft
+22,IDS vs IPS,Network Security Monitoring,Day 35,Day 36,Day 38,Day 42,Day 49,Day 65,Detection vs prevention
+23,Shellcode writing,Binary Exploitation Intro,Day 45,Day 46,Day 48,Day 52,Day 59,Day 75,execve syscall
+24,GDB debugging,Reverse Engineering,Day 52,Day 53,Day 55,Day 59,Day 66,Day 82,Breakpoints and examination
+25,Dynamic malware analysis,Malware Analysis,Day 58,Day 59,Day 61,Day 65,Day 72,Day 88,Sandbox techniques
+26,Format string bugs,Advanced Exploitation,Day 64,Day 65,Day 67,Day 71,Day 78,Day 94,%n exploitation
+27,Cryptography best practices,Secure Coding,Day 73,Day 74,Day 76,Day 80,Day 87,Day 103,Key management
+28,Subdomain enumeration,Bug Bounty Methodology,Day 78,Day 79,Day 81,Day 85,Day 92,Day 108,Tools and techniques
+29,OWASP Top 10,Web Application Security,Day 15,Day 16,Day 18,Day 22,Day 29,Day 45,All 10 vulnerabilities
+30,Process management,Linux Fundamentals,Day 2,Day 3,Day 5,Day 9,Day 16,Day 32,ps/top/kill commands

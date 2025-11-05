@@ -1,0 +1,62 @@
+CyberMastery Training Package - File Manifest
+Generated: 2025-10-17T00:00:00Z
+Learner: 47
+
+=== Core Files ===
+course.pdf - Comprehensive curriculum documentation (A4 printable)
+index.html - Single-file responsive offline portal
+intake.json - Learner profile and ethics acceptance form
+resources.json - 40 vetted free cybersecurity resources
+commands.csv - Command reference mapped to domains
+schedule.csv - 12-week intensive schedule
+schedule.ics - Calendar import file
+spaced_repetition.csv - Concept review schedule
+one_week_sprint.md - Quick-start 1-week intensive guide
+progress_template.csv - Daily progress logging template
+
+=== Labs & Infrastructure ===
+labs.zip - Complete lab environment (VMs, containers, binaries, scripts)
+  ├── README.md - Lab setup and usage documentation
+  ├── vagrant/Vagrantfile - VM provisioning (Kali, Metasploitable)
+  ├── docker/docker-compose.yml - Container orchestration
+  ├── binaries/ - Vulnerable C programs for exploitation practice
+  └── scripts/ - Automation and validation scripts
+
+=== Validation & Remediation ===
+validate_artifacts.py - Automated artifact scoring engine
+autopilot_pseudocode.py - SWOT analysis and adaptive path generator
+
+=== Penalty & Enforcement ===
+penalty_modes/
+  ├── self_lock.sh - Time-based material lockout
+  ├── reduction.csv - Score reduction rules
+  └── public_record.sh - Accountability logging
+
+=== Drive & Automation ===
+drive_upload.py - Google Drive upload automation
+drive_deploy_instructions.txt - OAuth setup guide
+apps_script_code.js - Google Apps Script daily reminders
+notion_push.js - Notion database integration
+
+=== Documentation ===
+deploy_readme.md - Quick-start CLI deployment guide
+manifest.txt - This file
+
+=== Checksums (SHA256) ===
+03c74f0607ffd8fe55c6008dae52c9720656c328589c01c7d4b76f060f9df793  ./validate_artifacts.py
+040dae74ed1e7b1af9d092a57cdab01faebf57e1d8a39a27c6fd483686dd186c  ./notion_push.js
+10f353e37f0d0e6885e02e31c203c4660ca6fedbf5e33188322f9e42644b13db  ./generate_course_pdf.py
+2cbf70571e7a5b3b68b5d49828cdec31292f6bac1f8fd09ebf983fbb256c0a02  ./resources.json
+68c7d05ca88b686bccfe51cace97d6ca05e7c25f70cfdb1ba143c27b413f39c5  ./drive_upload.py
+8ec7b77438dc983d100ab38b060431a046b6269d13134d102ddcdbb9e42978ea  ./apps_script_code.js
+c23d2026f1dc4ecf9b0436dfd8ddd9d21f896573252da26d46a73a60e99f765b  ./intake.json
+c3841c60fd1cdec86fbc39aabe5e89a3c1cfb214cfe1b093d135850042b17799  ./autopilot_pseudocode.py
+c421b4bdecda222406fbfd6bc13a433c9845da5a5ae0cd309f162a14f5886eb2  ./schedule.csv
+f3980c7bcc8e89037dd421d55063d3f34d67e8a9657ebe648fcdc93c29da1c43  ./one_week_sprint.md
+f730f9851676e0cf12751757a98efbc96c410fa009632415f05f6e1ff8506612  ./commands.csv
+f7b7f2bf47616ad91c05fe164e20c565693673b3ffb814a646b981bea05da465  ./spaced_repetition.csv
+fae2fbc8969591082d055e1249eb8d04706364db611f2a24816e2d5c2a99c980  ./index.html
+
+=== File Count ===
+Total files in package: 27
+Total size: 240K

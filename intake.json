@@ -1,0 +1,84 @@
+{
+  "learner_id": "47",
+  "version": "1.0",
+  "ethics_statement": "All labs and resources are for lawful, defensive, and educational use only. The learner must not perform unauthorized testing against third‑party systems. Provisioning scripts will not run until the learner affirms: I_WILL_NOT_ATTACK_LIVE_SYSTEMS = true.",
+  "intake_questions": [
+    {
+      "id": "linux_exp",
+      "question": "Rate your Linux/Unix command-line experience (0=none, 10=expert)",
+      "type": "integer",
+      "range": [0, 10],
+      "required": true,
+      "default": 0
+    },
+    {
+      "id": "prog_skill",
+      "question": "Rate your programming skills in C/Python (0=none, 10=expert)",
+      "type": "integer",
+      "range": [0, 10],
+      "required": true,
+      "default": 0
+    },
+    {
+      "id": "windows_internals",
+      "question": "Rate your Windows internals knowledge (0=none, 10=expert)",
+      "type": "integer",
+      "range": [0, 10],
+      "required": true,
+      "default": 0
+    },
+    {
+      "id": "networking",
+      "question": "Rate your networking/protocols knowledge (0=none, 10=expert)",
+      "type": "integer",
+      "range": [0, 10],
+      "required": true,
+      "default": 0
+    },
+    {
+      "id": "weekly_hours",
+      "question": "How many hours per week can you dedicate to training? (7-40)",
+      "type": "integer",
+      "range": [7, 40],
+      "required": true,
+      "default": 15
+    }
+  ],
+  "ethics_acceptance": {
+    "I_WILL_NOT_ATTACK_LIVE_SYSTEMS": false,
+    "acceptance_text": "I confirm that I will use these skills, tools, and knowledge solely for lawful, authorized, and defensive security purposes. I will not perform any unauthorized access, testing, or exploitation against systems I do not own or have explicit written permission to test.",
+    "required": true
+  },
+  "behavioral_options": {
+    "penalty_mode": {
+      "type": "enum",
+      "options": ["none", "self_lock", "reduction", "public_record"],
+      "default": "none",
+      "description": "Enforcement mechanism for missed tasks",
+      "requires_consent": true
+    },
+    "allow_weekend_personal": {
+      "type": "boolean",
+      "default": false,
+      "description": "Allow personal-life task reminders on weekends"
+    },
+    "daily_reminder_time": {
+      "type": "string",
+      "default": "09:00",
+      "format": "HH:MM",
+      "description": "Preferred time for daily email reminders (Mon-Fri only)"
+    }
+  },
+  "learner_responses": {
+    "linux_exp": 2,
+    "prog_skill": 2,
+    "windows_internals": 0,
+    "networking": 2,
+    "weekly_hours": 15,
+    "I_WILL_NOT_ATTACK_LIVE_SYSTEMS": true,
+    "penalty_mode_consent": true,
+    "penalty_mode": "none",
+    "allow_weekend_personal": false,
+    "daily_reminder_time": "10:00"
+  }
+}

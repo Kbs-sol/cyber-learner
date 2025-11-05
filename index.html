@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberMastery Training Package</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 40px 30px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        .header .subtitle {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+        
+        .ethics-banner {
+            background: #dc3545;
+            color: white;
+            padding: 15px 30px;
+            border-left: 5px solid #c82333;
+            margin: 0;
+        }
+        
+        .ethics-banner strong {
+            display: block;
+            font-size: 1.1em;
+            margin-bottom: 5px;
+        }
+        
+        .summary-box {
+            background: #f8f9fa;
+            border-left: 4px solid #667eea;
+            padding: 20px 30px;
+            margin: 30px;
+            border-radius: 5px;
+        }
+        
+        .summary-box h2 {
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+        
+        .content {
+            padding: 30px;
+        }
+        
+        .metadata {
+            background: #e9ecef;
+            padding: 15px 20px;
+            border-radius: 5px;
+            margin-bottom: 30px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+        
+        .metadata-item {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .metadata-item strong {
+            color: #495057;
+            font-size: 0.9em;
+            margin-bottom: 3px;
+        }
+        
+        .metadata-item span {
+            color: #212529;
+            font-weight: 600;
+        }
+        
+        .section {
+            margin-bottom: 40px;
+        }
+        
+        .section h2 {
+            color: #2a5298;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        
+        .domain-card {
+            background: #f8f9fa;
+            border-left: 4px solid #28a745;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+            transition: transform 0.2s;
+        }
+        
+        .domain-card:hover {
+            transform: translateX(5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .domain-card h3 {
+            color: #28a745;
+            margin-bottom: 10px;
+        }
+        
+        .domain-card .concepts {
+            margin: 10px 0;
+        }
+        
+        .domain-card .concepts ul {
+            list-style-position: inside;
+            margin-left: 10px;
+        }
+        
+        .domain-card .labs {
+            background: white;
+            padding: 10px;
+            border-radius: 3px;
+            margin-top: 10px;
+        }
+        
+        .domain-card .labs h4 {
+            color: #495057;
+            margin-bottom: 5px;
+        }
+        
+        .tools-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .tool-card {
+            background: #fff;
+            border: 2px solid #dee2e6;
+            padding: 15px;
+            border-radius: 5px;
+            transition: border-color 0.2s;
+        }
+        
+        .tool-card:hover {
+            border-color: #667eea;
+        }
+        
+        .tool-card strong {
+            color: #667eea;
+            display: block;
+            margin-bottom: 5px;
+        }
+        
+        .schedule-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        
+        .schedule-table th,
+        .schedule-table td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #dee2e6;
+        }
+        
+        .schedule-table th {
+            background: #2a5298;
+            color: white;
+            font-weight: 600;
+        }
+        
+        .schedule-table tr:nth-child(even) {
+            background: #f8f9fa;
+        }
+        
+        .schedule-table tr:hover {
+            background: #e9ecef;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background: #667eea;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background 0.2s;
+            margin: 5px;
+        }
+        
+        .btn:hover {
+            background: #5568d3;
+        }
+        
+        .btn-danger {
+            background: #dc3545;
+        }
+        
+        .btn-danger:hover {
+            background: #c82333;
+        }
+        
+        .resources-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .resource-card {
+            background: white;
+            border: 1px solid #dee2e6;
+            padding: 15px;
+            border-radius: 5px;
+        }
+        
+        .resource-card h4 {
+            color: #667eea;
+            margin-bottom: 5px;
+        }
+        
+        .resource-card .category {
+            display: inline-block;
+            background: #28a745;
+            color: white;
+            padding: 3px 8px;
+            border-radius: 3px;
+            font-size: 0.8em;
+            margin-bottom: 10px;
+        }
+        
+        .resource-card .difficulty {
+            display: inline-block;
+            background: #ffc107;
+            color: #333;
+            padding: 3px 8px;
+            border-radius: 3px;
+            font-size: 0.8em;
+            margin-bottom: 10px;
+            margin-left: 5px;
+        }
+        
+        .footer {
+            background: #212529;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 1.8em;
+            }
+            
+            .metadata {
+                grid-template-columns: 1fr;
+            }
+            
+            .tools-grid,
+            .resources-list {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>🛡️ CyberMastery Training Package</h1>
+            <p class="subtitle">Outcome-Guaranteed Cybersecurity Mastery Program</p>
+        </div>
+        
+        <!-- Ethics Banner -->
+        <div class="ethics-banner">
+            <strong>⚠️ ETHICS STATEMENT</strong>
+            <p>All labs and resources are for lawful, defensive, and educational use only. The learner must not perform unauthorized testing against third‑party systems. Provisioning scripts will not run until the learner affirms: I_WILL_NOT_ATTACK_LIVE_SYSTEMS = true.</p>
+        </div>
+        
+        <!-- Summary -->
+        <div class="summary-box">
+            <h2>📋 Program Summary</h2>
+            <p>This comprehensive training package delivers professional-grade competence across eight cybersecurity domains: ethical hacking, bug bounty hunting, web application security, network security monitoring, malware analysis, reverse engineering, binary exploitation, and secure coding. The curriculum enforces measurable outcomes through adaptive remediation, automated progress tracking, and behavioral engineering. All labs execute locally in isolated environments. Completion yields portfolio-ready artifacts demonstrating operational capability in penetration testing, vulnerability research, and defensive security operations.</p>
+        </div>
+        
+        <!-- Content -->
+        <div class="content">
+            <!-- Metadata -->
+            <div class="metadata">
+                <div class="metadata-item">
+                    <strong>Generated:</strong>
+                    <span id="timestamp">2025-10-17T00:00:00Z</span>
+                </div>
+                <div class="metadata-item">
+                    <strong>Learner ID:</strong>
+                    <span>47</span>
+                </div>
+                <div class="metadata-item">
+                    <strong>Version:</strong>
+                    <span>1.0</span>
+                </div>
+                <div class="metadata-item">
+                    <strong>Accountability Protocol:</strong>
+                    <span>Artifact-based validation</span>
+                </div>
+            </div>
+            
+            <!-- Learning Domains -->
+            <div class="section">
+                <h2>🎯 Learning Domains</h2>
+                
+                <div class="domain-card">
+                    <h3>1. Linux Fundamentals & Command Line</h3>
+                    <p>Master essential command-line skills that form the foundation for all security work.</p>
+                    <div class="concepts">
+                        <strong>Core Concepts:</strong>
+                        <ul>
+                            <li>File system navigation and permissions</li>
+                            <li>Process management and shell scripting</li>
+                            <li>Text processing and automation</li>
+                        </ul>
+                    </div>
+                    <div class="labs">
+                        <h4>Labs:</h4>
+                        Lab A: OverTheWire Bandit | Lab B: Permissions forensics | Lab C: Shell automation | Lab D: Log analysis
+                    </div>
+                </div>
+                
+                <div class="domain-card">
+                    <h3>2. Networking & Protocol Analysis</h3>
+                    <p>Understand network protocols critical for offensive and defensive operations.</p>
+                    <div class="concepts">
+                        <strong>Core Concepts:</strong>
+                        <ul>
+                            <li>OSI model and TCP/IP stack</li>
+                            <li>Packet analysis with Wireshark</li>
+                            <li>Network reconnaissance and mapping</li>
+                        </ul>
+                    </div>
+                    <div class="labs">
+                        <h4>Labs:</h4>
+                        Lab A: Subnetting exercises | Lab B: Packet capture analysis | Lab C: Nmap scanning | Lab D: Traffic reconstruction
+                    </div>
+                </div>
+                
+                <div class="domain-card">
+                    <h3>3. Web Application Security</h3>
+                    <p>Exploit web vulnerabilities and understand OWASP Top 10 threats.</p>
+                    <div class="concepts">
+                        <strong>Core Concepts:</strong>
+                        <ul>
+                            <li>SQL injection and XSS attacks</li>
+                            <li>Authentication and session flaws</li>
+                            <li>Business logic vulnerabilities</li>
+                        </ul>
+                    </div>
+                    <div class="labs">
+                        <h4>Labs:</h4>
+                        Lab A: DVWA SQL injection | Lab B: XSS payloads | Lab C: WebGoat challenges | Lab D: Custom app pentest
+                    </div>
+                </div>
+                
+                <div class="domain-card">
+                    <h3>4. Python for Security</h3>
+                    <p>Develop automation scripts and custom security tools.</p>
+                    <div class="concepts">
+                        <strong>Core Concepts:</strong>
+                        <ul>
+                            <li>Socket programming and network scripts</li>
+                            <li>Exploit development with pwntools</li>
+                            <li>Automation and tool creation</li>
+                        </ul>
+                    </div>
+                    <div class="labs">
+                        <h4>Labs:</h4>
+                        Lab A: Python basics | Lab B: Port scanner | Lab C: Recon automation | Lab D: Custom fuzzer
+                    </div>
+                </div>
+                
+                <div class="domain-card">
+                    <h3>5. Ethical Hacking & Penetration Testing</h3>
+                    <p>Conduct professional penetration tests using industry-standard methodology.</p>
+                    <div class="concepts">
+                        <strong>Core Concepts:</strong>
+                        <ul>
+                            <li>Penetration testing methodology</li>
+                            <li>Metasploit Framework exploitation</li>
+                            <li>Post-exploitation and privilege escalation</li>
+                        </ul>
+                    </div>
+                    <div class="labs">
+                        <h4>Labs:</h4>
+                        Lab A: Methodology practice | Lab B: Vulnerability scanning | Lab C: Metasploit exploitation | Lab D: Full VM compromise
+                    </div>
+                </div>
+                
+                <div class="domain-card">
+                    <h3>6. Binary Exploitation</h3>
+                    <p>Exploit memory corruption vulnerabilities and bypass modern protections.</p>
+                    <div class="concepts">
+                        <strong>Core Concepts:</strong>
+                        <ul>
+                            <li>Buffer overflows and shellcode</li>
+                            <li>Stack and heap exploitation</li>
+                            <li>ROP chain construction</li>
+                        </ul>
+                    </div>
+                    <div class="labs">
+                        <h4>Labs:</h4>
+                        Lab A: Stack overflow | Lab B: Shellcode injection | Lab C: Bypass protections | Lab D: Heap exploitation
+                    </div>
+                </div>
+                
+                <div class="domain-card">
+                    <h3>7. Reverse Engineering & Malware Analysis</h3>
+                    <p>Analyze binaries and malware using static and dynamic techniques.</p>
+                    <div class="concepts">
+                        <strong>Core Concepts:</strong>
+                        <ul>
+                            <li>Assembly language and disassembly</li>
+                            <li>Ghidra and GDB debugging</li>
+                            <li>Malware behavior analysis</li>
+                        </ul>
+                    </div>
+                    <div class="labs">
+                        <h4>Labs:</h4>
+                        Lab A: Assembly basics | Lab B: Ghidra analysis | Lab C: Crackme challenge | Lab D: Malware sandbox
+                    </div>
+                </div>
+                
+                <div class="domain-card">
+                    <h3>8. Secure Coding & Defensive Controls</h3>
+                    <p>Implement security best practices and defensive measures.</p>
+                    <div class="concepts">
+                        <strong>Core Concepts:</strong>
+                        <ul>
+                            <li>Input validation and sanitization</li>
+                            <li>Cryptographic best practices</li>
+                            <li>Secure code review</li>
+                        </ul>
+                    </div>
+                    <div class="labs">
+                        <h4>Labs:</h4>
+                        Lab A: Code review | Lab B: Auth implementation | Lab C: Vulnerability remediation | Lab D: Secure app build
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Tools -->
+            <div class="section">
+                <h2>🛠️ Essential Tools</h2>
+                <div class="tools-grid">
+                    <div class="tool-card">
+                        <strong>Kali Linux</strong>
+                        <p>Primary penetration testing distribution with pre-installed tools</p>
+                    </div>
+                    <div class="tool-card">
+                        <strong>Burp Suite</strong>
+                        <p>Web application security testing platform</p>
+                    </div>
+                    <div class="tool-card">
+                        <strong>Metasploit</strong>
+                        <p>Exploitation framework for penetration testing</p>
+                    </div>
+                    <div class="tool-card">
+                        <strong>Wireshark</strong>
+                        <p>Network protocol analyzer for packet inspection</p>
+                    </div>
+                    <div class="tool-card">
+                        <strong>Nmap</strong>
+                        <p>Network discovery and security scanning tool</p>
+                    </div>
+                    <div class="tool-card">
+                        <strong>Ghidra</strong>
+                        <p>Software reverse engineering suite by NSA</p>
+                    </div>
+                    <div class="tool-card">
+                        <strong>GDB + PEDA</strong>
+                        <p>Debugger for binary exploitation</p>
+                    </div>
+                    <div class="tool-card">
+                        <strong>Python + pwntools</strong>
+                        <p>Exploit development and CTF framework</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Schedule Options -->
+            <div class="section">
+                <h2>📅 Schedule Options</h2>
+                <p><strong>12-Week Intensive:</strong> 15-20 hours/week, Monday-Friday focused training with weekend capstones</p>
+                <p><strong>24-Week Gradual:</strong> 7-10 hours/week, flexible pacing for learners with limited availability</p>
+                
+                <table class="schedule-table">
+                    <thead>
+                        <tr>
+                            <th>Week</th>
+                            <th>Domain Focus</th>
+                            <th>Key Deliverable</th>
+                            <th>Hours</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>Linux Fundamentals</td>
+                            <td>forensics_report.txt</td>
+                            <td>12</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Networking Basics</td>
+                            <td>recon_report.pdf</td>
+                            <td>12</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>Web Application Security</td>
+                            <td>webgoat_completions.json</td>
+                            <td>13</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>Python Scripting</td>
+                            <td>custom_fuzzer.py</td>
+                            <td>13</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>Ethical Hacking</td>
+                            <td>pwned_proof.txt</td>
+                            <td>13</td>
+                        </tr>
+                        <tr>
+                            <td>6</td>
+                            <td>Mid-Course Capstone</td>
+                            <td>midterm_report.pdf</td>
+                            <td>18</td>
+                        </tr>
+                        <tr>
+                            <td>7</td>
+                            <td>Binary Exploitation</td>
+                            <td>bypass_canary.py</td>
+                            <td>13</td>
+                        </tr>
+                        <tr>
+                            <td>8</td>
+                            <td>Reverse Engineering</td>
+                            <td>ctf_writeup.md</td>
+                            <td>13</td>
+                        </tr>
+                        <tr>
+                            <td>9</td>
+                            <td>Malware Analysis</td>
+                            <td>malware_report.pdf</td>
+                            <td>13</td>
+                        </tr>
+                        <tr>
+                            <td>10</td>
+                            <td>Advanced Exploitation</td>
+                            <td>advanced_pwn.py</td>
+                            <td>13</td>
+                        </tr>
+                        <tr>
+                            <td>11</td>
+                            <td>Secure Coding</td>
+                            <td>secure_app.zip</td>
+                            <td>13</td>
+                        </tr>
+                        <tr>
+                            <td>12</td>
+                            <td>Final Capstone</td>
+                            <td>final_report.pdf</td>
+                            <td>26</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <!-- Getting Started -->
+            <div class="section">
+                <h2>🚀 Getting Started</h2>
+                <ol style="line-height: 2;">
+                    <li>Complete <code>intake.json</code> with your skill levels and preferences</li>
+                    <li>Accept ethics statement: <code>I_WILL_NOT_ATTACK_LIVE_SYSTEMS = true</code></li>
+                    <li>Run <code>python autopilot_remediate.py</code> to generate personalized path</li>
+                    <li>Extract and provision <code>labs.zip</code> in your environment</li>
+                    <li>Configure Google Apps Script for automated reminders</li>
+                    <li>Begin Week 1 according to your selected schedule</li>
+                </ol>
+                
+                <div style="margin-top: 20px;">
+                    <a href="#" class="btn">📄 View Course PDF</a>
+                    <a href="#" class="btn">📦 Download Labs</a>
+                    <a href="#" class="btn btn-danger">⚠️ Accept Ethics Statement</a>
+                </div>
+            </div>
+            
+            <!-- Resources Preview -->
+            <div class="section">
+                <h2>📚 Resources (40 vetted platforms)</h2>
+                <p>All resources are free, legal, and use lawful lab targets. Full list available in <code>resources.json</code></p>
+                <div class="resources-list">
+                    <div class="resource-card">
+                        <h4>OverTheWire: Bandit</h4>
+                        <span class="category">Linux Fundamentals</span>
+                        <span class="difficulty">Beginner</span>
+                        <p>Essential Linux command-line skills through progressive challenges. 8 hours estimated.</p>
+                    </div>
+                    <div class="resource-card">
+                        <h4>HackTheBox Academy</h4>
+                        <span class="category">Comprehensive Training</span>
+                        <span class="difficulty">All Levels</span>
+                        <p>Free modules on penetration testing fundamentals. 100 hours estimated.</p>
+                    </div>
+                    <div class="resource-card">
+                        <h4>Burp Suite Academy</h4>
+                        <span class="category">Web Security</span>
+                        <span class="difficulty">Beginner to Advanced</span>
+                        <p>Free interactive web security learning with labs. 50 hours estimated.</p>
+                    </div>
+                    <div class="resource-card">
+                        <h4>Exploit Education</h4>
+                        <span class="category">Binary Exploitation</span>
+                        <span class="difficulty">Intermediate to Advanced</span>
+                        <p>Vulnerable VMs for learning memory corruption exploits. 40 hours estimated.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Footer -->
+        <div class="footer">
+            <p><strong>CyberMastery Training Package v1.0</strong></p>
+            <p>Generated: <span id="footer-timestamp">2025-10-17</span> | For educational and authorized security testing only</p>
+        </div>
+    </div>
+    
+    <script>
+        // Set timestamps
+        const now = new Date().toISOString();
+        document.getElementById('timestamp').textContent = now;
+        document.getElementById('footer-timestamp').textContent = now.split('T')[0];
+    </script>
+</body>
+</html>
